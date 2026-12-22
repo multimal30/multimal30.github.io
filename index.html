@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mal Syazani | Cybersecurity, AI & IoT</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+
+    /* Header / Hero */
+    header {
+      padding: 4rem 0 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tag {
+      display: inline-block;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: 2.75rem;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 1.75rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--text);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    /* Sections */
+    section {
+      padding: 3rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text);
+    }
+
+    /* Grid Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .tech-list {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .pill {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      font-size: 0.8rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    /* Experience Timeline */
+    .timeline-item {
+      margin-bottom: 1.75rem;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-role {
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+
+    .timeline-date {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .timeline-org {
+      color: var(--accent);
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Skills */
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .skill-badge {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 2rem 0 1rem;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.1rem;
+      }
+      header {
+        padding: 2.5rem 0 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero -->
+    <header>
+      <div class="tag">Portfolio</div>
+      <h1>Mal Syazani</h1>
+      <p class="subtitle">
+        Lecturer, Researcher & Technologist specializing in Cybersecurity, Artificial Intelligence, and IoT. Based in Malaysia.
+      </p>
+      <div class="links">
+        <a href="mailto:your-email@example.com" class="btn btn-primary">Email Me</a>
+        <a href="https://github.com/your-username" target="_blank" class="btn">GitHub</a>
+        <a href="https://linkedin.com/in/your-username" target="_blank" class="btn">LinkedIn</a>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p style="color: var(--muted);">
+        I hold a Bachelor's degree in Cybersecurity and am currently pursuing a Master's degree in Artificial Intelligence at Universiti Tenaga Nasional (UNITEN). Alongside teaching at Methodist College Kuala Lumpur (MCKL), I build embedded IoT systems, explore applied machine learning and computer vision, and perform component-level electronics diagnostics and repair.
+      </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Skimmer Detector (RF Power Meter)</h3>
+          <p>
+            An ESP32-based ultra-wideband RF power meter spanning 1 MHz to 10,000 MHz designed to detect anomalous wireless signals and skimming hardware.
+          </p>
+          <div class="tech-list">
+            <span class="pill">ESP32</span>
+            <span class="pill">IoT</span>
+            <span class="pill">RF Hardware</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Real-Time Hand Detection</h3>
+          <p>
+            A low-latency computer vision application for live hand detection and tracking built using C++ and OpenCV in Visual Studio.
+          </p>
+          <div class="tech-list">
+            <span class="pill">C++</span>
+            <span class="pill">OpenCV</span>
+            <span class="pill">Computer Vision</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Adversarial Robustness in AI</h3>
+          <p>
+            Graduate research evaluating power consumption prediction models and their resilience against Fast Gradient Sign Method (FGSM) noise injection.
+          </p>
+          <div class="tech-list">
+            <span class="pill">Python</span>
+            <span class="pill">Machine Learning</span>
+            <span class="pill">Google Colab</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Component-Level Electronics Repair</h3>
+          <p>
+            Micro-soldering and board-level fault diagnostics for consumer drones, displays, and embedded electronics using bench instrumentation.
+          </p>
+          <div class="tech-list">
+            <span class="pill">PCB Diagnostics</span>
+            <span class="pill">Micro-soldering</span>
+            <span class="pill">Hardware</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience & Education</h2>
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <span class="timeline-role">Lecturer</span>
+          <span class="timeline-date">2026 – Present</span>
+        </div>
+        <div class="timeline-org">Methodist College Kuala Lumpur (MCKL)</div>
+        <p>Teaching computing and technology subjects with a focus on cybersecurity, AI, and IoT fundamentals.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <span class="timeline-role">PROTÉGÉ Trainee (OJT)</span>
+          <span class="timeline-date">2026</span>
+        </div>
+        <div class="timeline-org">Tenaga Nasional Berhad (TNB ILSAS / IDCC)</div>
+        <p>Built Power Apps prototypes, automated email notification workflows, and drafted internal cybersecurity awareness policies and materials.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <span class="timeline-role">Master of Artificial Intelligence</span>
+          <span class="timeline-date">Ongoing</span>
+        </div>
+        <div class="timeline-org">Universiti Tenaga Nasional (UNITEN)</div>
+        <p>Coursework in Advanced Machine Learning, NLP, Computer Vision, Reinforcement Learning, and AI Ethics.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <span class="timeline-role">Bachelor of Cybersecurity</span>
+          <span class="timeline-date">Completed</span>
+        </div>
+        <div class="timeline-org">Universiti Tenaga Nasional (UNITEN)</div>
+        <p>Focused on network security, systems architecture, and applied computing.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-wrap">
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">C++</span>
+        <span class="skill-badge">MATLAB</span>
+        <span class="skill-badge">OpenCV</span>
+        <span class="skill-badge">ESP32 / Arduino</span>
+        <span class="skill-badge">Power Apps</span>
+        <span class="skill-badge">Cybersecurity</span>
+        <span class="skill-badge">Machine Learning</span>
+        <span class="skill-badge">PCB Diagnostics & Soldering</span>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Mal Syazani. Hosted on GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
