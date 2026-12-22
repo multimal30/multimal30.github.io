@@ -3,19 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="./MalLogo.png" />
   <title>Mal Syazani | Projects</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=6" />
 </head>
 <body>
   <nav>
     <div class="nav-container">
-      <a href="index.html" class="logo">Mal Syazani</a>
+      <a href="index.html" class="logo">
+        <img src="./MalLogo.png" alt="Mal Logo" class="nav-logo-img" />
+      </a>
       <div class="nav-links">
         <a href="index.html">Home</a>
-        <a href="experience.html">Experience</a>
         <a href="education.html">Education</a>
-        <a href="projects.html" class="active">Projects</a>
+        <a href="credentials.html">Credentials</a>
         <a href="skills.html">Skills</a>
+        <a href="experience.html">Experience</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="contacts.html">Contact</a>
       </div>
     </div>
   </nav>
@@ -24,43 +30,34 @@
     <h2>Projects</h2>
     <div class="grid">
       <div class="card">
-        <h3>Skimmer Detector (RF Power Meter)</h3>
-        <p>An ESP32-based ultra-wideband RF power meter spanning 1 MHz to 10,000 MHz designed to detect anomalous wireless signals and skimming hardware.</p>
-        <div class="tech-list">
-          <span class="pill">ESP32</span>
-          <span class="pill">IoT</span>
-          <span class="pill">RF Hardware</span>
-        </div>
+        <h3>Skimmer Detector</h3>
+        <p>Portable 1 MHz–10 GHz RF detector using ESP32 and AD8317 log detector for real-time signal analysis and threshold alerts.</p>
+        <div class="tech-list"><span class="pill">ESP32</span><span class="pill">AD8317</span><span class="pill">RF Security</span></div>
       </div>
-
       <div class="card">
-        <h3>Real-Time Hand Detection</h3>
-        <p>A low-latency computer vision application for live hand detection and tracking built using C++ and OpenCV in Visual Studio.</p>
-        <div class="tech-list">
-          <span class="pill">C++</span>
-          <span class="pill">OpenCV</span>
-          <span class="pill">Computer Vision</span>
-        </div>
+        <h3>Secured Farming with Drones</h3>
+        <p>Three-ESP32 weather station, server, and drone telemetry architecture with encrypted links and a C++/HTML/PHP/JS dashboard.</p>
+        <div class="tech-list"><span class="pill">ESP32</span><span class="pill">C++</span><span class="pill">PHP / JS</span></div>
       </div>
-
       <div class="card">
-        <h3>Adversarial Robustness in AI</h3>
-        <p>Graduate research evaluating power consumption prediction models and their resilience against Fast Gradient Sign Method (FGSM) noise injection.</p>
-        <div class="tech-list">
-          <span class="pill">Python</span>
-          <span class="pill">Machine Learning</span>
-          <span class="pill">Google Colab</span>
-        </div>
+        <h3>Flying Bike GUI</h3>
+        <p>Unity simulation interface for speedometers, menus, and signals coupled to physical Arduino hardware.</p>
+        <div class="tech-list"><span class="pill">Unity</span><span class="pill">Arduino</span></div>
       </div>
-
       <div class="card">
-        <h3>Component-Level Electronics Repair</h3>
-        <p>Micro-soldering and board-level fault diagnostics for consumer drones, displays, and embedded electronics using bench instrumentation.</p>
-        <div class="tech-list">
-          <span class="pill">PCB Diagnostics</span>
-          <span class="pill">Micro-soldering</span>
-          <span class="pill">Hardware</span>
-        </div>
+        <h3>IoT Device Management App</h3>
+        <p>C# WPF desktop utility for CRUD device tracking, simulated Online/Offline states, and action logs.</p>
+        <div class="tech-list"><span class="pill">C#</span><span class="pill">.NET WPF</span></div>
+      </div>
+      <div class="card">
+        <h3>Infineon Consultation</h3>
+        <p>Sensor-to-microcontroller calibration and Wiser Perceptron integration for HVAC telemetry and client demos.</p>
+        <div class="tech-list"><span class="pill">Embedded</span><span class="pill">Sensors</span></div>
+      </div>
+      <div class="card">
+        <h3>Single-Phase Wiring &amp; Solar PV Lab</h3>
+        <p>Hands-on electrical safety testing, continuity/insulation diagnostics, and OSHA-compliant bench instruction.</p>
+        <div class="tech-list"><span class="pill">Solar PV</span><span class="pill">Diagnostics</span></div>
       </div>
     </div>
   </main>
