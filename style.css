@@ -48,13 +48,12 @@ nav {
   height: 64px;
 }
 .nav-logo-img {
-  width: 100px;
-  height: 100px;
+  height: 36px;
+  width: auto;
+  max-width: 110px;
   object-fit: contain;
-  background: #f8fafc;
-  border-radius: 999px;
-  padding: 2px;
   flex-shrink: 0;
+  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.25));
 }
 .logo {
   font-weight: 700;
